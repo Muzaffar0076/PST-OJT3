@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic
+python-decouple
+psycopg[binary]
+aiosqlite
+pytest
+httpx
